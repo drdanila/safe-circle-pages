@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Safe Circle</title>
+<style>
+  :root { color-scheme: light dark; --bg:#fff; --fg:#111; --muted:#555; --line:#e4e4e7; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f0f11; --fg:#ececee; --muted:#a1a1aa; --line:#2a2a2e; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:44rem; margin:0 auto; padding:2.5rem 1.25rem 4rem; }
+  h1 { font-size:1.75rem; line-height:1.25; margin:0 0 .25rem; }
+  h2 { font-size:1.1rem; margin:2rem 0 .5rem; }
+  .lede, .updated { color:var(--muted); }
+  .updated { margin:0 0 2rem; font-size:.9rem; }
+  table { border-collapse:collapse; width:100%; margin:1rem 0; font-size:.925rem; }
+  th, td { text-align:left; padding:.5rem .6rem; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { color:var(--muted); font-weight:600; }
+  ul { padding-left:1.25rem; }
+  li { margin:.35rem 0; }
+  a { color:inherit; text-underline-offset:3px; }
+  code { background:color-mix(in srgb, var(--fg) 8%, transparent); padding:.1em .35em; border-radius:4px; font-size:.9em; }
+  footer { margin-top:3rem; padding-top:1.25rem; border-top:1px solid var(--line); color:var(--muted); font-size:.875rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Privacy Policy — Safe Circle</h1>
+  <p class="updated">Last updated: 19 August 2026. Applies to the Safe Circle apps for Android and
+  iOS (package / bundle id <code>ua.safecircle.app</code>).</p>
+
+  <p class="lede">Safe Circle tells you whether the people you care about are inside an active
+  air-raid alert zone, and lets them confirm they are safe. To do that it needs the least data it
+  can work with: a display name, an oblast, and a push token.
+  <strong>Precise location is never collected, transmitted or stored.</strong></p>
+
+  <h2>What we collect</h2>
+  <table>
+    <tr><th>Data</th><th>Why</th><th>Who sees it</th></tr>
+    <tr><td>Display name you type at onboarding</td><td>So circle members can tell each other apart</td><td>Members of your circles</td></tr>
+    <tr><td>Oblast (region), chosen from a list</td><td>To match you against active alert zones</td><td>Members of your circles, if you leave region sharing on</td></tr>
+    <tr><td>Push notification token</td><td>To deliver alerts and check-in notifications</td><td>Server only</td></tr>
+    <tr><td>Anonymous account id</td><td>To tie your data to your device without asking for an email</td><td>Server only</td></tr>
+    <tr><td>Check-in timestamps ("I'm safe")</td><td>To show your status to your circle</td><td>Members of your circles</td></tr>
+    <tr><td>App-open timestamps ("sign of life")</td><td>Optional dead-man's switch; off unless you turn it on</td><td>Members of your circles</td></tr>
+  </table>
+  <p>We do <strong>not</strong> collect: precise or background location, contacts, photos, health or
+  fitness data, biometrics, advertising identifiers. There is no analytics SDK, no advertising and no
+  third-party tracking. We do not sell data, and we do not use it for advertising.</p>
+
+  <h2>Where the data lives</h2>
+  <p>Data is stored in Google Firebase (Cloud Firestore, Firebase Authentication, Firebase Cloud
+  Messaging) in the <strong>europe-central2</strong> region (Warsaw, Poland). Traffic is encrypted in
+  transit. Access is restricted by server-side security rules: only members of a circle can read that
+  circle's data, and role changes are enforced on the server, not in the app.</p>
+  <p>Air-raid alert data comes from the official sources <code>ukrainealarm</code> and
+  <code>alerts.in.ua</code>. Requests to them are made by our server, never by your device, so those
+  providers do not receive your data.</p>
+
+  <h2>The threat-direction layer (experimental)</h2>
+  <p>The app can optionally show "threat direction" hints derived from public Telegram channels. This
+  information is <strong>unverified, secondary, and is not an official alert</strong>. It is off by
+  default, it never raises an alarm, and it must not be relied on for safety decisions. Official
+  air-raid alerts are always the primary signal.</p>
+
+  <h2>Retention and deletion</h2>
+  <p>Your data lives for as long as your account does. You can:</p>
+  <ul>
+    <li><strong>delete your account from inside the app</strong> — Settings → Account → Delete
+    account. This is immediate and irreversible: it removes your profile, your membership and
+    check-in history in every circle, the invites you created, your push tokens and the anonymous
+    account itself. If you own a circle it passes to another member (an admin first); if you are its
+    only member the circle is deleted with you. Full walkthrough:
+    <a href="/delete-account.html">/delete-account.html</a>;</li>
+    <li>leave a single circle — your membership record in that circle is removed immediately, the
+    rest of the account stays;</li>
+    <li>if you no longer have the app, request deletion by writing to
+    <a href="mailto:dr.danila.it@gmail.com">dr.danila.it@gmail.com</a>; we delete it within 30 days.
+    Sign-in is anonymous and we hold no email or phone number, so include your display name and
+    circle name or we cannot find the record.</li>
+  </ul>
+  <p>Deleting the app alone does not delete server-side data — use one of the routes above.</p>
+
+  <h2>Children</h2>
+  <p>Safe Circle is not directed at children under 13 and we do not knowingly collect their data.</p>
+
+  <h2>Your rights (GDPR)</h2>
+  <p>You may request access to, correction of, or deletion of your data, and object to processing, by
+  writing to <a href="mailto:dr.danila.it@gmail.com">dr.danila.it@gmail.com</a>. The legal basis for
+  processing is your consent, given when you complete onboarding and when you opt into optional
+  features.</p>
+
+  <h2>Changes</h2>
+  <p>Material changes will be announced in the app before they take effect. The date at the top of
+  this page always reflects the current version.</p>
+
+  <footer>
+    Safe Circle · <a href="mailto:dr.danila.it@gmail.com">dr.danila.it@gmail.com</a><br>
+    Safe Circle доповнює, але не замінює офіційні системи оповіщення.
+  </footer>
+</main>
+</body>
+</html>

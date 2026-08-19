@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Видалення акаунта — Safe Circle</title>
+<style>
+  :root { color-scheme: light dark; --bg:#fff; --fg:#111; --muted:#555; --line:#e4e4e7; --accent:#b3261e; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f0f11; --fg:#ececee; --muted:#a1a1aa; --line:#2a2a2e; --accent:#f2b8b5; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:44rem; margin:0 auto; padding:2.5rem 1.25rem 4rem; }
+  h1 { font-size:1.75rem; line-height:1.25; margin:0 0 .5rem; }
+  h2 { font-size:1.1rem; margin:2rem 0 .5rem; }
+  .lede { color:var(--muted); margin:0 0 2rem; }
+  ol, ul { padding-left:1.25rem; }
+  li { margin:.35rem 0; }
+  .card { border:1px solid var(--line); border-radius:12px; padding:1rem 1.25rem; margin:1rem 0; }
+  a { color:inherit; text-underline-offset:3px; }
+  code { background:color-mix(in srgb, var(--fg) 8%, transparent); padding:.1em .35em; border-radius:4px; font-size:.9em; }
+  footer { margin-top:3rem; padding-top:1.25rem; border-top:1px solid var(--line); color:var(--muted); font-size:.875rem; }
+  .warn { color:var(--accent); font-weight:600; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Видалення акаунта Safe Circle</h1>
+  <p class="lede">Застосунок Safe Circle (<code>ua.safecircle.app</code>). Ця сторінка описує, як
+  видалити акаунт і які дані буде стерто.</p>
+
+  <h2>Спосіб 1 — у застосунку (найшвидший)</h2>
+  <div class="card">
+    <ol>
+      <li>Відкрийте Safe Circle.</li>
+      <li>Перейдіть у <strong>Налаштування</strong>.</li>
+      <li>Прокрутіть до розділу <strong>Акаунт</strong> і натисніть <strong>Видалити акаунт</strong>.</li>
+      <li>Підтвердіть дію.</li>
+    </ol>
+    <p>Видалення відбувається одразу. <span class="warn">Скасувати неможливо.</span></p>
+  </div>
+
+  <h2>Спосіб 2 — запит електронною поштою</h2>
+  <div class="card">
+    <p>Якщо ви більше не маєте доступу до застосунку, напишіть на
+    <a href="mailto:dr.danila.it@gmail.com?subject=Safe%20Circle%20—%20видалення%20акаунта">dr.danila.it@gmail.com</a>
+    з темою «Видалення акаунта».</p>
+    <p>Оскільки вхід у Safe Circle анонімний і ми не зберігаємо ані e-mail, ані номер телефону,
+    вкажіть у листі ваше <strong>ім'я в колі</strong> та <strong>назву кола</strong> — інакше ми не
+    зможемо знайти запис. Запит опрацьовуємо протягом 30 днів.</p>
+  </div>
+
+  <h2>Що буде видалено</h2>
+  <ul>
+    <li>ваш профіль (ім'я, обрана область, налаштування сповіщень);</li>
+    <li>участь у <strong>всіх</strong> колах разом із історією чек-інів;</li>
+    <li>запрошення, які ви створили;</li>
+    <li>токени push-сповіщень;</li>
+    <li>сам анонімний обліковий запис.</li>
+  </ul>
+  <p>Якщо ви <strong>власник кола</strong>, воно перейде до іншого учасника (спершу до адміністратора).
+  Якщо ви єдиний учасник — коло буде видалено разом з акаунтом.</p>
+
+  <h2>Що залишається</h2>
+  <ul>
+    <li>Дані про тривоги — вони публічні, надходять з ukrainealarm та alerts.in.ua і не пов'язані з вами.</li>
+    <li>Знеособлені службові журнали — до 30 днів, без прив'язки до вашого акаунта.</li>
+  </ul>
+  <p>Видалення застосунку з телефону <strong>не</strong> видаляє дані на сервері — скористайтеся одним
+  зі способів вище.</p>
+
+  <footer>
+    Safe Circle · <a href="mailto:dr.danila.it@gmail.com">dr.danila.it@gmail.com</a><br>
+    Safe Circle доповнює, але не замінює офіційні системи оповіщення.
+  </footer>
+</main>
+</body>
+</html>
